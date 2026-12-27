@@ -20,7 +20,7 @@
 
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: en
-Canonical: https://freeforcharity.github.io/FFC-EX-kieranrunnelsdev.org/.well-known/security.txt
-Canonical: https://freeforcharity.github.io/FFC-EX-kieranrunnelsdev.org/security.txt
-Policy: https://freeforcharity.github.io/FFC-EX-kieranrunnelsdev.org/vulnerability-disclosure-policy
-Acknowledgments: https://freeforcharity.github.io/FFC-EX-kieranrunnelsdev.org/security-acknowledgements
+Canonical: https://kieranrunnelsdev.org/.well-known/security.txt
+Canonical: https://kieranrunnelsdev.org/security.txt
+Policy: https://kieranrunnelsdev.org/vulnerability-disclosure-policy
+Acknowledgments: https://kieranrunnelsdev.org/security-acknowledgements
